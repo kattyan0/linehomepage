@@ -52,6 +52,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero { overflow: hidden; background: radial-gradient(circle at 89% 20%, rgba(6,199,85,.16), transparent 25%), radial-gradient(circle at 10% 90%, rgba(239,115,87,.11), transparent 24%), linear-gradient(135deg, #fff, #effbf3 60%, #fff); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 560px) minmax(260px, 340px); align-items: center; gap: 0; padding: 72px 0 78px; }
 .badge { display: inline-flex; padding: 5px 11px; color: var(--green-dark); background: #fff; border: 1px solid #bde7cc; border-radius: 999px; font-size: 13px; font-weight: 900; line-height: 1.4; }
+.badge-emphasis { padding: 9px 17px; font-size: 16px; letter-spacing: .03em; }
 .hero-title { display: flex; flex-direction: column; gap: 8px; margin: 15px 0 17px; color: var(--ink); line-height: 1.2; }
 .hero-title > * { min-width: 0; max-width: 100%; }
 .hero-title-kicker { color: var(--coral); font-size: clamp(19px, 2.1vw, 28px); font-weight: 900; }
@@ -74,6 +75,9 @@ section:not(.hero) { padding: 88px 0; }
 .section-title p { margin: 0; }
 
 .problem-panel { display: grid; grid-template-columns: 1fr .9fr; gap: 34px; align-items: center; }
+.pain-title { grid-column: 1 / -1; margin-bottom: -6px; text-align: center; }
+.pain-title h2 { margin-bottom: 5px; }
+.pain-title p { margin: 0; }
 .problem-list { display: grid; gap: 14px; }
 .problem-item { display: flex; gap: 15px; padding: 21px; background: #fff; border: 1px solid #f0e4d4; border-radius: 16px; }
 .problem-item b { display: grid; width: 28px; height: 28px; flex: 0 0 auto; place-items: center; color: #fff; background: var(--coral); border-radius: 50%; }
@@ -205,6 +209,8 @@ footer { padding: 35px 0; color: #d9eee3; background: #073d2c; }
   .section-title { margin-bottom: 28px; }
   .section-title h2, .consult-box h2 { font-size: 28px; }
   .problem-panel, .split, .about-grid, .service-grid, .case-grid, .plan-grid, .flow, .footer-grid { grid-template-columns: 1fr; }
+  .pain-title { grid-column: auto; margin-bottom: 0; text-align: left; }
+  .badge-emphasis { font-size: 14px; }
   .problem-panel, .split { gap: 25px; }
   .quote-box { padding: 25px; }
   .quote-box h3 { font-size: 22px; }
